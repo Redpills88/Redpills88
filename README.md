@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi there, I'm Alex 👋
 
-<!--
-**Redpills88/Redpills88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a self-taught developer based in Greece 🇬🇷, currently learning 
+web development and Git/GitHub workflows.
 
-Here are some ideas to get you started:
+### 🔭 Currently working on
+- A personal portfolio website ([my-portfolio](https://github.com/Redpills88/my-portfolio))
+- Building educational content in Greek for beginner developers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Learning
+- HTML, CSS, JavaScript
+- Git, GitHub, and team workflows
+- Local AI with Ollama
+
+### 🛠️ Tech I use
+- VS Code
+- Git + GitHub
+- Windows
+
+### 📫 How to reach me
+- GitHub: [@Redpills88](https://github.com/Redpills88)
+
+### 🌟 Fun fact
+I recently made my first open-source contribution — and it felt amazing! 🎉
